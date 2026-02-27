@@ -1,0 +1,173 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CosmosMcpServer</name>
+    </assembly>
+    <members>
+        <member name="T:CosmosMcpServer.Models.AbandonedCart">
+            <summary>
+            Represents an abandoned shopping cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.Id">
+            <summary>
+            Gets or sets the unique identifier for the abandoned cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.UserId">
+            <summary>
+            Gets or sets the user identifier associated with this abandoned cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.Items">
+            <summary>
+            Gets or sets the items in the abandoned cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.TotalValue">
+            <summary>
+            Gets or sets the total value of all items in the cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.HoursAgo">
+            <summary>
+            Gets or sets the number of hours since the cart was abandoned.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.AbandonedCart.AbandonedAt">
+            <summary>
+            Gets or sets the date and time when the cart was abandoned.
+            </summary>
+        </member>
+        <member name="T:CosmosMcpServer.Models.CartEvent">
+            <summary>
+            Represents an event related to shopping cart activities.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartEvent.UserId">
+            <summary>
+            Gets or sets the user identifier associated with this cart event.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartEvent.ProductId">
+            <summary>
+            Gets or sets the product identifier involved in this cart event.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartEvent.Action">
+            <summary>
+            Gets or sets the action performed (e.g., addToCart, removeFromCart, checkout).
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartEvent.Timestamp">
+            <summary>
+            Gets or sets the timestamp when this event occurred.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartEvent.Quantity">
+            <summary>
+            Gets or sets the quantity of products involved in this event.
+            </summary>
+        </member>
+        <member name="T:CosmosMcpServer.Models.CartItem">
+            <summary>
+            Represents an item in a shopping cart.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartItem.ProductId">
+            <summary>
+            Gets or sets the product identifier.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartItem.Price">
+            <summary>
+            Gets or sets the price of the product.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.CartItem.Quantity">
+            <summary>
+            Gets or sets the quantity of this product in the cart.
+            </summary>
+        </member>
+        <member name="T:CosmosMcpServer.Models.UserSession">
+            <summary>
+            Represents a user session with browsing activity metrics.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.Id">
+            <summary>
+            Gets or sets the unique identifier for the session.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.UserId">
+            <summary>
+            Gets or sets the user identifier associated with this session.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.StartTime">
+            <summary>
+            Gets or sets the start time of the session.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.EndTime">
+            <summary>
+            Gets or sets the end time of the session.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.PagesViewed">
+            <summary>
+            Gets or sets the number of pages viewed during this session.
+            </summary>
+        </member>
+        <member name="P:CosmosMcpServer.Models.UserSession.Actions">
+            <summary>
+            Gets or sets the list of actions performed during this session.
+            </summary>
+        </member>
+        <member name="T:CosmosMcpServer.Tools.AnalyzeUserBehaviorTool">
+            <summary>
+            MCP tool for analyzing user behavior patterns and metrics.
+            </summary>
+        </member>
+        <member name="M:CosmosMcpServer.Tools.AnalyzeUserBehaviorTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:CosmosMcpServer.Tools.AnalyzeUserBehaviorTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement},CosmosMcpServer.Models.UserSession[],CosmosMcpServer.Models.CartEvent[])">
+            <summary>
+            Executes the user behavior analysis for a specified user.
+            </summary>
+            <param name="arguments">Dictionary containing userId and optional metricType parameters.</param>
+            <param name="sessions">Array of user sessions to analyze.</param>
+            <param name="cartEvents">Array of cart events to analyze.</param>
+            <returns>An object containing the user behavior analysis and metrics.</returns>
+            <exception cref="T:System.ArgumentException">Thrown when the userId parameter is missing.</exception>
+        </member>
+        <member name="T:CosmosMcpServer.Tools.GetAbandonedCartsTool">
+            <summary>
+            MCP tool for retrieving abandoned shopping carts within a specified time period.
+            </summary>
+        </member>
+        <member name="M:CosmosMcpServer.Tools.GetAbandonedCartsTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:CosmosMcpServer.Tools.GetAbandonedCartsTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement},CosmosMcpServer.Models.AbandonedCart[])">
+            <summary>
+            Executes the abandoned carts query filtering by time period.
+            </summary>
+            <param name="arguments">Dictionary containing optional hours parameter.</param>
+            <param name="abandonedCarts">Array of abandoned carts to filter.</param>
+            <returns>An object containing the filtered abandoned carts list and summary statistics.</returns>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

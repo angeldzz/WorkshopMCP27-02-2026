@@ -1,0 +1,685 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>McpWorkshop.Shared</name>
+    </assembly>
+    <members>
+        <member name="T:McpWorkshop.Shared.Configuration.DataSourceSettings">
+            <summary>
+            Data source connection settings.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.DataSourceSettings.SqlConnectionString">
+            <summary>
+            Gets or sets the SQL database connection string.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.DataSourceSettings.CosmosConnectionString">
+            <summary>
+            Gets or sets the Cosmos DB connection string.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.DataSourceSettings.CosmosDatabase">
+            <summary>
+            Gets or sets the Cosmos DB database name.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.DataSourceSettings.BlobStorageConnectionString">
+            <summary>
+            Gets or sets the Azure Blob Storage connection string.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.DataSourceSettings.LocalDataPath">
+            <summary>
+            Gets or sets the local file system path for data files.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Configuration.PerformanceSettings">
+            <summary>
+            Performance-related configuration settings.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.PerformanceSettings.ResourceResponseTimeMs">
+            <summary>
+            Gets or sets the target response time for resource reads in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.PerformanceSettings.ToolResponseTimeMs">
+            <summary>
+            Gets or sets the target response time for tool execution in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.PerformanceSettings.MaxLoggingOverheadMs">
+            <summary>
+            Gets or sets the maximum logging overhead in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.PerformanceSettings.EnablePerformanceTracking">
+            <summary>
+            Gets or sets a value indicating whether performance tracking is enabled.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Configuration.RateLimitSettings">
+            <summary>
+            Rate limiting configuration settings.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.RateLimitSettings.Enabled">
+            <summary>
+            Gets or sets a value indicating whether rate limiting is enabled.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.RateLimitSettings.ResourcesPerMinute">
+            <summary>
+            Gets or sets the maximum number of resource requests allowed per minute.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.RateLimitSettings.ToolsPerMinute">
+            <summary>
+            Gets or sets the maximum number of tool execution requests allowed per minute.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.RateLimitSettings.UnauthenticatedPerMinute">
+            <summary>
+            Gets or sets the maximum number of requests allowed per minute for unauthenticated users.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Configuration.SecuritySettings">
+            <summary>
+            Security-related configuration settings for the MCP workshop servers.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.RequireAuthentication">
+            <summary>
+            Gets or sets a value indicating whether authentication is required.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.JwtSecret">
+            <summary>
+            Gets or sets the secret key used for JWT token generation.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.JwtIssuer">
+            <summary>
+            Gets or sets the JWT token issuer identifier.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.JwtAudience">
+            <summary>
+            Gets or sets the JWT token audience identifier.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.JwtExpirationMinutes">
+            <summary>
+            Gets or sets the JWT token expiration time in minutes.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.SecuritySettings.RateLimit">
+            <summary>
+            Gets or sets the rate limiting configuration.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Configuration.ServerInfo">
+            <summary>
+            Represents server information and metadata.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.ServerInfo.Name">
+            <summary>
+            Gets or sets the server name.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.ServerInfo.Version">
+            <summary>
+            Gets or sets the server version.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.ServerInfo.ProtocolVersion">
+            <summary>
+            Gets or sets the MCP protocol version supported by this server.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.ServerInfo.Port">
+            <summary>
+            Gets or sets the port number on which the server listens.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.ServerInfo.Host">
+            <summary>
+            Gets or sets the host address of the server.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Configuration.WorkshopSettings">
+            <summary>
+            Configuration settings for MCP workshop servers.
+            Provides centralized configuration management for all exercises.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Configuration.WorkshopSettings.SectionName">
+            <summary>
+            The configuration section name for workshop settings.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.WorkshopSettings.Server">
+            <summary>
+            Gets or sets the server information.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.WorkshopSettings.Security">
+            <summary>
+            Gets or sets the security configuration.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.WorkshopSettings.Performance">
+            <summary>
+            Gets or sets the performance settings.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Configuration.WorkshopSettings.DataSources">
+            <summary>
+            Gets or sets the data source connections.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Logging.IStructuredLogger">
+            <summary>
+            Provides structured logging capabilities for MCP workshop servers.
+            Implements observability patterns required by Constitution Principle V.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.IStructuredLogger.LogRequest(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Logs an incoming MCP request.
+            </summary>
+            <param name="method">The method name being invoked.</param>
+            <param name="requestId">The unique request identifier.</param>
+            <param name="parameters">Optional dictionary of request parameters.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.IStructuredLogger.LogResponse(System.String,System.String,System.Int64,System.Int32)">
+            <summary>
+            Logs an MCP response.
+            </summary>
+            <param name="method">The method name that was invoked.</param>
+            <param name="requestId">The unique request identifier.</param>
+            <param name="durationMs">The request duration in milliseconds.</param>
+            <param name="statusCode">The HTTP status code of the response.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.IStructuredLogger.LogError(System.String,System.String,System.Exception,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Logs an error that occurred during request processing.
+            </summary>
+            <param name="method">The method name where the error occurred.</param>
+            <param name="requestId">The unique request identifier.</param>
+            <param name="exception">The exception that was thrown.</param>
+            <param name="context">Optional dictionary of contextual information.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.IStructuredLogger.LogToolExecution(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Int64,System.Boolean)">
+            <summary>
+            Logs the execution of an MCP tool.
+            </summary>
+            <param name="toolName">The name of the tool being executed.</param>
+            <param name="requestId">The unique request identifier.</param>
+            <param name="parameters">Dictionary of tool parameters.</param>
+            <param name="durationMs">The tool execution duration in milliseconds.</param>
+            <param name="success">Indicates whether the tool execution was successful.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.IStructuredLogger.LogResourceAccess(System.String,System.String,System.Int64,System.Boolean)">
+            <summary>
+            Logs access to an MCP resource.
+            </summary>
+            <param name="resourceUri">The URI of the resource being accessed.</param>
+            <param name="requestId">The unique request identifier.</param>
+            <param name="durationMs">The resource access duration in milliseconds.</param>
+            <param name="success">Indicates whether the resource access was successful.</param>
+        </member>
+        <member name="T:McpWorkshop.Shared.Logging.StructuredLogger">
+            <summary>
+            Concrete implementation of structured logging with sensitive field redaction.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.#ctor(Microsoft.Extensions.Logging.ILogger{McpWorkshop.Shared.Logging.StructuredLogger})">
+            <summary>
+            Initializes a new instance of the <see cref="T:McpWorkshop.Shared.Logging.StructuredLogger"/> class.
+            </summary>
+            <param name="logger">The logger instance.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.LogRequest(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <inheritdoc/>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.LogResponse(System.String,System.String,System.Int64,System.Int32)">
+            <inheritdoc/>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.LogError(System.String,System.String,System.Exception,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <inheritdoc/>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.LogToolExecution(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Int64,System.Boolean)">
+            <inheritdoc/>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.LogResourceAccess(System.String,System.String,System.Int64,System.Boolean)">
+            <inheritdoc/>
+        </member>
+        <member name="M:McpWorkshop.Shared.Logging.StructuredLogger.RedactSensitiveFields(System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Redacts sensitive fields from parameter dictionaries.
+            Implements security requirement from Exercise 3 contract.
+            </summary>
+            <param name="fields">The dictionary of fields to sanitize.</param>
+            <returns>A new dictionary with sensitive values redacted.</returns>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.JsonRpcError">
+            <summary>
+            Represents a JSON-RPC 2.0 error object.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcError.Code">
+            <summary>
+            Gets or sets the error code. A number that indicates the error type that occurred.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcError.Message">
+            <summary>
+            Gets or sets a short description of the error.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcError.Data">
+            <summary>
+            Gets or sets additional information about the error. This member is optional.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes">
+            <summary>
+            Standard JSON-RPC 2.0 error codes.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.ParseError">
+            <summary>
+            Invalid JSON was received by the server. An error occurred on the server while parsing the JSON text.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.InvalidRequest">
+            <summary>
+            The JSON sent is not a valid Request object.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.MethodNotFound">
+            <summary>
+            The method does not exist or is not available.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.InvalidParams">
+            <summary>
+            Invalid method parameters.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.InternalError">
+            <summary>
+            Internal JSON-RPC error.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.Unauthorized">
+            <summary>
+            Custom error code: The request requires authentication.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.Forbidden">
+            <summary>
+            Custom error code: The authenticated user does not have permission to perform this operation.
+            </summary>
+        </member>
+        <member name="F:McpWorkshop.Shared.Mcp.JsonRpcErrorCodes.RateLimitExceeded">
+            <summary>
+            Custom error code: The rate limit for requests has been exceeded.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.JsonRpcRequest">
+            <summary>
+            Represents a JSON-RPC 2.0 request message.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcRequest.JsonRpc">
+            <summary>
+            Gets or sets the JSON-RPC protocol version. Must be "2.0".
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcRequest.Method">
+            <summary>
+            Gets or sets the name of the method to be invoked.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcRequest.Params">
+            <summary>
+            Gets or sets the parameter values to be used during the invocation of the method.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcRequest.Id">
+            <summary>
+            Gets or sets the request identifier. This member is optional and can be null.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.JsonRpcResponse">
+            <summary>
+            Represents a JSON-RPC 2.0 response message.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcResponse.JsonRpc">
+            <summary>
+            Gets or sets the JSON-RPC protocol version. Must be "2.0".
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcResponse.Result">
+            <summary>
+            Gets or sets the result of the method invocation. This member is required on success and must not exist if there was an error.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcResponse.Error">
+            <summary>
+            Gets or sets the error object in case the method invocation failed. This member is required on error and must not exist if there was no error.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.JsonRpcResponse.Id">
+            <summary>
+            Gets or sets the request identifier. This must be the same as the value of the id member in the request.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.LoggingCapabilities">
+            <summary>
+            Represents logging-related server capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.LoggingCapabilities.Levels">
+            <summary>
+            Gets or sets the logging levels supported by the server.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.McpServerBase">
+            <summary>
+            Base class for MCP servers providing common functionality.
+            Implements MCP-First design principle (Constitution I).
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.#ctor(McpWorkshop.Shared.Logging.IStructuredLogger,Microsoft.Extensions.Options.IOptions{McpWorkshop.Shared.Configuration.WorkshopSettings})">
+            <summary>
+            Initializes a new instance of the <see cref="T:McpWorkshop.Shared.Mcp.McpServerBase"/> class.
+            </summary>
+            <param name="logger">The structured logger instance.</param>
+            <param name="settings">The workshop settings.</param>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.McpServerBase.Logger">
+            <summary>
+            Gets the structured logger instance.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.McpServerBase.Settings">
+            <summary>
+            Gets the workshop settings.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.GenerateRequestId">
+            <summary>
+            Generates a unique request ID for tracking.
+            </summary>
+            <returns>A unique request identifier.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.IsValidJsonRpcRequest(McpWorkshop.Shared.Mcp.JsonRpcRequest,System.String@)">
+            <summary>
+            Validates JSON-RPC 2.0 request format.
+            </summary>
+            <param name="request">The JSON-RPC request to validate.</param>
+            <param name="error">Output parameter containing error message if validation fails.</param>
+            <returns>True if the request is valid; otherwise, false.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.GetServerInfo">
+            <summary>
+            Gets server information for initialize response.
+            </summary>
+            <returns>Server information including name, version, and protocol version.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.CreateSuccessResponse(System.Object,System.Object)">
+            <summary>
+            Creates a JSON-RPC 2.0 success response.
+            </summary>
+            <param name="result">The result object to include in the response.</param>
+            <param name="id">The request identifier.</param>
+            <returns>A JSON-RPC success response.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Mcp.McpServerBase.CreateErrorResponse(System.Int32,System.String,System.Object,System.Object)">
+            <summary>
+            Creates a JSON-RPC 2.0 error response.
+            </summary>
+            <param name="code">The error code.</param>
+            <param name="message">The error message.</param>
+            <param name="data">Additional error data.</param>
+            <param name="id">The request identifier.</param>
+            <returns>A JSON-RPC error response.</returns>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.ResourceCapabilities">
+            <summary>
+            Represents resource-related server capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ResourceCapabilities.Subscribe">
+            <summary>
+            Gets or sets a value indicating whether resource subscriptions are supported.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ResourceCapabilities.ListChanged">
+            <summary>
+            Gets or sets a value indicating whether the server can notify clients when the list of resources changes.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.ServerCapabilities">
+            <summary>
+            Represents the capabilities supported by an MCP server.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerCapabilities.Resources">
+            <summary>
+            Gets or sets the resource-related capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerCapabilities.Tools">
+            <summary>
+            Gets or sets the tool-related capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerCapabilities.Logging">
+            <summary>
+            Gets or sets the logging-related capabilities.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.ServerInfo">
+            <summary>
+            Represents MCP server information and capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerInfo.Name">
+            <summary>
+            Gets or sets the name of the MCP server.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerInfo.Version">
+            <summary>
+            Gets or sets the version of the MCP server.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerInfo.ProtocolVersion">
+            <summary>
+            Gets or sets the MCP protocol version supported by this server.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ServerInfo.Capabilities">
+            <summary>
+            Gets or sets the server capabilities.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Mcp.ToolCapabilities">
+            <summary>
+            Represents tool-related server capabilities.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Mcp.ToolCapabilities.ListChanged">
+            <summary>
+            Gets or sets a value indicating whether the server can notify clients when the list of tools changes.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Monitoring.PerformanceMetrics">
+            <summary>
+            Performance metrics for a specific operation.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.TotalRequests">
+            <summary>
+            Gets the total number of requests.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.SuccessfulRequests">
+            <summary>
+            Gets the number of successful requests.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.FailedRequests">
+            <summary>
+            Gets the number of failed requests.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.AverageDurationMs">
+            <summary>
+            Gets the average duration of requests in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.MinDurationMs">
+            <summary>
+            Gets the minimum duration of a request in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.MaxDurationMs">
+            <summary>
+            Gets the maximum duration of a request in milliseconds.
+            </summary>
+        </member>
+        <member name="P:McpWorkshop.Shared.Monitoring.PerformanceMetrics.SuccessRate">
+            <summary>
+            Gets the success rate as a percentage.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceMetrics.ToString">
+            <summary>
+            Returns a string representation of the performance metrics.
+            </summary>
+            <returns>A formatted string containing the metrics summary.</returns>
+        </member>
+        <member name="T:McpWorkshop.Shared.Monitoring.PerformanceTracker">
+            <summary>
+            Tracks performance metrics for MCP server operations.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.#ctor(Microsoft.Extensions.Logging.ILogger{McpWorkshop.Shared.Monitoring.PerformanceTracker})">
+            <summary>
+            Initializes a new instance of the <see cref="T:McpWorkshop.Shared.Monitoring.PerformanceTracker"/> class.
+            </summary>
+            <param name="logger">The logger instance.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.TrackRequest(System.String,System.String)">
+            <summary>
+            Start tracking a request.
+            </summary>
+            <param name="method">The method name being tracked.</param>
+            <param name="id">Optional request identifier.</param>
+            <returns>A disposable tracker instance.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.GetMetrics(System.String)">
+            <summary>
+            Get metrics for a specific method.
+            </summary>
+            <param name="method">The method name.</param>
+            <returns>The performance metrics for the specified method, or null if not found.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.GetAllMetrics">
+            <summary>
+            Get all tracked metrics.
+            </summary>
+            <returns>A dictionary of all tracked metrics by method name.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.RecordRequest(System.String,System.Int64,System.Boolean)">
+            <summary>
+            Record a request completion.
+            </summary>
+            <param name="method">The method name.</param>
+            <param name="elapsedMs">The elapsed time in milliseconds.</param>
+            <param name="success">Indicates whether the request was successful.</param>
+        </member>
+        <member name="T:McpWorkshop.Shared.Monitoring.PerformanceTracker.RequestTracker">
+            <summary>
+            Request tracker disposable.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Monitoring.PerformanceTracker.RequestTracker.Dispose">
+            <summary>
+            Stops the stopwatch and records the request metrics upon disposal.
+            </summary>
+        </member>
+        <member name="T:McpWorkshop.Shared.Security.InputSanitizer">
+            <summary>
+            Utility class for input sanitization.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.InputSanitizer.SanitizeHtml(System.String)">
+            <summary>
+            Sanitize HTML input to prevent XSS attacks.
+            </summary>
+            <param name="input">The input string to sanitize.</param>
+            <returns>The sanitized HTML string.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.InputSanitizer.SanitizeString(System.String,System.Int32)">
+            <summary>
+            Validate and sanitize string input (remove control characters).
+            </summary>
+            <param name="input">The input string to sanitize.</param>
+            <param name="maxLength">The maximum allowed length.</param>
+            <returns>The sanitized string.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.InputSanitizer.IsValidEmail(System.String)">
+            <summary>
+            Validate email format.
+            </summary>
+            <param name="email">The email address to validate.</param>
+            <returns>True if the email is valid; otherwise, false.</returns>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.InputSanitizer.IsValidUri(System.String)">
+            <summary>
+            Validate URI format.
+            </summary>
+            <param name="uri">The URI to validate.</param>
+            <returns>True if the URI is valid; otherwise, false.</returns>
+        </member>
+        <member name="T:McpWorkshop.Shared.Security.SecurityHeadersMiddleware">
+            <summary>
+            Middleware to add security headers to all responses.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.SecurityHeadersMiddleware.#ctor(Microsoft.AspNetCore.Http.RequestDelegate)">
+            <summary>
+            Initializes a new instance of the <see cref="T:McpWorkshop.Shared.Security.SecurityHeadersMiddleware"/> class.
+            </summary>
+            <param name="next">The next middleware in the pipeline.</param>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.SecurityHeadersMiddleware.InvokeAsync(Microsoft.AspNetCore.Http.HttpContext)">
+            <summary>
+            Invokes the middleware to add security headers to the response.
+            </summary>
+            <param name="context">The HTTP context.</param>
+            <returns>A task representing the asynchronous operation.</returns>
+        </member>
+        <member name="T:McpWorkshop.Shared.Security.SecurityHeadersMiddlewareExtensions">
+            <summary>
+            Extension methods for SecurityHeadersMiddleware.
+            </summary>
+        </member>
+        <member name="M:McpWorkshop.Shared.Security.SecurityHeadersMiddlewareExtensions.UseSecurityHeaders(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            Adds the SecurityHeadersMiddleware to the application pipeline.
+            </summary>
+            <param name="builder">The application builder.</param>
+            <returns>The application builder for method chaining.</returns>
+        </member>
+    </members>
+</doc>

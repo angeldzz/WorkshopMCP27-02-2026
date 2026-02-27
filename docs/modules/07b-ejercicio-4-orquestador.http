@@ -1,0 +1,45 @@
+# Prueba 1: Clientes nuevos en España
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "¿Cuántos clientes nuevos registrados en España este mes?" }
+
+###
+
+# Prueba 2: Carritos abandonados
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "¿Qué usuarios abandonaron carritos en las últimas 24 horas?" }
+
+###
+
+# Prueba 3: Resumen de ventas (Patrón paralelo)
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "Dame un resumen de las ventas de esta semana" }
+
+###
+
+# Prueba 4: Estado de pedido (Patrón secuencial)
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "¿Cuál es el estado del pedido #1002?" }
+
+###
+
+# Prueba 5: Top 10 productos más vendidos
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "¿Cuáles son los 10 productos más vendidos?" }
+
+###
+
+# Prueba 6: Cache
+POST http://localhost:5004/query
+Content-Type: application/json
+
+{ "query": "¿Dame el estado de la orden 1002?" }

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "FqMSxQSHiys=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Servers\\CosmosMcpServer\\CosmosMcpServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.3.0\\microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\modelcontextprotocol\\1.0.0\\modelcontextprotocol.1.0.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\modelcontextprotocol.core\\1.0.0\\modelcontextprotocol.core.1.0.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\stylecop.analyzers\\1.2.0-beta.556\\stylecop.analyzers.1.2.0-beta.556.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\stylecop.analyzers.unstable\\1.2.0.556\\stylecop.analyzers.unstable.1.2.0.556.nupkg.sha512"
+  ],
+  "logs": []
+}

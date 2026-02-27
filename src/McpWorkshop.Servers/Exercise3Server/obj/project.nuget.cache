@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "9L+AeCKCd8k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Servers\\Exercise3Server\\Exercise3Server.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.3.0\\microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.15.0\\microsoft.identitymodel.abstractions.8.15.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.15.0\\microsoft.identitymodel.jsonwebtokens.8.15.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.identitymodel.logging\\8.15.0\\microsoft.identitymodel.logging.8.15.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.15.0\\microsoft.identitymodel.tokens.8.15.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\modelcontextprotocol\\1.0.0\\modelcontextprotocol.1.0.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\modelcontextprotocol.core\\1.0.0\\modelcontextprotocol.core.1.0.0.nupkg.sha512",
+    "C:\\Users\\pinto\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.15.0\\system.identitymodel.tokens.jwt.8.15.0.nupkg.sha512"
+  ],
+  "logs": []
+}

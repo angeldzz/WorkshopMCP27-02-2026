@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RestApiMcpServer</name>
+    </assembly>
+    <members>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+        <member name="T:RestApiMcpServer.Tools.CheckInventoryTool">
+            <summary>
+            MCP tool for checking product inventory availability.
+            </summary>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.CheckInventoryTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.CheckInventoryTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement})">
+            <summary>
+            Executes the inventory check for a specified product.
+            </summary>
+            <param name="arguments">Dictionary containing the productId parameter.</param>
+            <returns>An object containing the inventory status and details.</returns>
+            <exception cref="T:System.ArgumentException">Thrown when the productId parameter is missing.</exception>
+        </member>
+        <member name="T:RestApiMcpServer.Tools.GetShippingStatusTool">
+            <summary>
+            MCP tool for retrieving shipping status and tracking information for orders.
+            </summary>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.GetShippingStatusTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.GetShippingStatusTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement})">
+            <summary>
+            Executes the shipping status lookup for a specified order.
+            </summary>
+            <param name="arguments">Dictionary containing the orderId parameter.</param>
+            <returns>An object containing the shipping status and tracking details.</returns>
+            <exception cref="T:System.ArgumentException">Thrown when the orderId parameter is missing.</exception>
+        </member>
+        <member name="T:RestApiMcpServer.Tools.GetTopProductsTool">
+            <summary>
+            MCP tool for retrieving top-selling products with sales statistics.
+            </summary>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.GetTopProductsTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:RestApiMcpServer.Tools.GetTopProductsTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement})">
+            <summary>
+            Executes the top products query with optional filtering parameters.
+            </summary>
+            <param name="arguments">Dictionary containing optional limit and period parameters.</param>
+            <returns>An object containing the top products ranking and statistics.</returns>
+        </member>
+    </members>
+</doc>

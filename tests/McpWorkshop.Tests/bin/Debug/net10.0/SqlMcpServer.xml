@@ -1,0 +1,189 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SqlMcpServer</name>
+    </assembly>
+    <members>
+        <member name="T:SqlMcpServer.Models.Customer">
+            <summary>
+            Represents a customer entity.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.Id">
+            <summary>
+            Gets or sets the unique identifier for the customer.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.Name">
+            <summary>
+            Gets or sets the customer's name.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.Email">
+            <summary>
+            Gets or sets the customer's email address.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.Phone">
+            <summary>
+            Gets or sets the customer's phone number.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.City">
+            <summary>
+            Gets or sets the customer's city.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.Country">
+            <summary>
+            Gets or sets the customer's country.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Customer.RegisteredAt">
+            <summary>
+            Gets or sets the date and time when the customer was registered.
+            </summary>
+        </member>
+        <member name="T:SqlMcpServer.Models.Order">
+            <summary>
+            Represents an order entity.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.Id">
+            <summary>
+            Gets or sets the unique identifier for the order.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.CustomerId">
+            <summary>
+            Gets or sets the customer identifier associated with this order.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.ProductId">
+            <summary>
+            Gets or sets the product identifier for the ordered item.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.Quantity">
+            <summary>
+            Gets or sets the quantity of products ordered.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.TotalAmount">
+            <summary>
+            Gets or sets the total amount for this order.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.OrderDate">
+            <summary>
+            Gets or sets the date and time when the order was placed.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Order.Status">
+            <summary>
+            Gets or sets the current status of the order.
+            </summary>
+        </member>
+        <member name="T:SqlMcpServer.Models.Product">
+            <summary>
+            Represents a product entity.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Id">
+            <summary>
+            Gets or sets the unique identifier for the product.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Name">
+            <summary>
+            Gets or sets the product name.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Category">
+            <summary>
+            Gets or sets the product category.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Price">
+            <summary>
+            Gets or sets the product price.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Stock">
+            <summary>
+            Gets or sets the available stock quantity.
+            </summary>
+        </member>
+        <member name="P:SqlMcpServer.Models.Product.Description">
+            <summary>
+            Gets or sets the product description.
+            </summary>
+        </member>
+        <member name="T:SqlMcpServer.Tools.GetOrderDetailsTool">
+            <summary>
+            MCP tool for retrieving detailed information about a specific order.
+            </summary>
+        </member>
+        <member name="M:SqlMcpServer.Tools.GetOrderDetailsTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:SqlMcpServer.Tools.GetOrderDetailsTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement},SqlMcpServer.Models.Order[],SqlMcpServer.Models.Customer[],SqlMcpServer.Models.Product[])">
+            <summary>
+            Executes the order details retrieval for a specified order ID.
+            </summary>
+            <param name="arguments">Dictionary containing the orderId parameter.</param>
+            <param name="orders">Array of orders to search.</param>
+            <param name="customers">Array of customers for lookup.</param>
+            <param name="products">Array of products for lookup.</param>
+            <returns>An object containing the order details including customer and product information.</returns>
+            <exception cref="T:System.ArgumentException">Thrown when the orderId parameter is missing.</exception>
+        </member>
+        <member name="T:SqlMcpServer.Tools.GetSalesSummaryTool">
+            <summary>
+            MCP tool for calculating aggregated sales statistics.
+            </summary>
+        </member>
+        <member name="M:SqlMcpServer.Tools.GetSalesSummaryTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:SqlMcpServer.Tools.GetSalesSummaryTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement},SqlMcpServer.Models.Order[])">
+            <summary>
+            Executes the sales summary calculation with optional date range and status filtering.
+            </summary>
+            <param name="arguments">Dictionary containing optional startDate, endDate, and status parameters.</param>
+            <param name="orders">Array of orders to analyze.</param>
+            <returns>An object containing the sales summary and statistics.</returns>
+        </member>
+        <member name="T:SqlMcpServer.Tools.QueryCustomersByCountryTool">
+            <summary>
+            MCP tool for querying customers by country and optionally by city.
+            </summary>
+        </member>
+        <member name="M:SqlMcpServer.Tools.QueryCustomersByCountryTool.GetDefinition">
+            <summary>
+            Gets the tool definition for MCP protocol.
+            </summary>
+            <returns>An object containing the tool definition with name, description, and input schema.</returns>
+        </member>
+        <member name="M:SqlMcpServer.Tools.QueryCustomersByCountryTool.Execute(System.Collections.Generic.Dictionary{System.String,System.Text.Json.JsonElement},SqlMcpServer.Models.Customer[])">
+            <summary>
+            Executes the customer query filtering by country and optionally by city.
+            </summary>
+            <param name="arguments">Dictionary containing country and optional city parameters.</param>
+            <param name="customers">Array of customers to filter.</param>
+            <returns>An object containing the filtered customer list and summary.</returns>
+            <exception cref="T:System.ArgumentException">Thrown when the country parameter is missing or empty.</exception>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

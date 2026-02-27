@@ -1,0 +1,6 @@
+{
+  "CosmosMcpServer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Servers\\CosmosMcpServer",
+  "McpWorkshop.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Shared",
+  "RestApiMcpServer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Servers\\RestApiMcpServer",
+  "SqlMcpServer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\pinto\\Escritorio\\workshop-mcp\\src\\McpWorkshop.Servers\\SqlMcpServer"
+}

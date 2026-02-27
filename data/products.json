@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Laptop Pro 15",
+    "price": 1299.99,
+    "id": 101,
+    "inStock": true,
+    "category": "Informática"
+  },
+  {
+    "name": "Mouse Inalámbrico",
+    "price": 29.99,
+    "id": 102,
+    "inStock": true,
+    "category": "Accesorios"
+  },
+  {
+    "name": "Teclado Mecánico",
+    "price": 89.99,
+    "id": 103,
+    "inStock": false,
+    "category": "Accesorios"
+  },
+  {
+    "name": "Monitor 27 pulgadas",
+    "price": 349.99,
+    "id": 104,
+    "inStock": true,
+    "category": "Informática"
+  },
+  {
+    "name": "Webcam HD",
+    "price": 79.99,
+    "id": 105,
+    "inStock": true,
+    "category": "Electrónica"
+  }
+]

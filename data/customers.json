@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Ana García",
+    "country": "España",
+    "id": 1,
+    "created": "2024-01-15T10:30:00Z",
+    "email": "ana.garcia@example.com"
+  },
+  {
+    "name": "Carlos Méndez",
+    "country": "México",
+    "id": 2,
+    "created": "2024-02-20T14:45:00Z",
+    "email": "carlos.mendez@example.com"
+  },
+  {
+    "name": "Laura Torres",
+    "country": "Argentina",
+    "id": 3,
+    "created": "2024-03-10T09:15:00Z",
+    "email": "laura.torres@example.com"
+  },
+  {
+    "name": "Miguel Rodríguez",
+    "country": "España",
+    "id": 4,
+    "created": "2024-04-05T16:20:00Z",
+    "email": "miguel.rodriguez@example.com"
+  },
+  {
+    "name": "Sofia Fernández",
+    "country": "Chile",
+    "id": 5,
+    "created": "2024-05-12T11:00:00Z",
+    "email": "sofia.fernandez@example.com"
+  }
+]

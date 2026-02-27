@@ -1,0 +1,15 @@
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\bin\Debug\net10.0\McpWorkshop.Shared.deps.json
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\bin\Debug\net10.0\McpWorkshop.Shared.dll
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\bin\Debug\net10.0\McpWorkshop.Shared.pdb
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\bin\Debug\net10.0\McpWorkshop.Shared.xml
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.csproj.AssemblyReference.cache
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.AssemblyInfoInputs.cache
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.AssemblyInfo.cs
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.csproj.CoreCompileInputs.cache
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.sourcelink.json
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.dll
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\refint\McpWorkshop.Shared.dll
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.xml
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\McpWorkshop.Shared.pdb
+C:\Users\pinto\Escritorio\workshop-mcp\src\McpWorkshop.Shared\obj\Debug\net10.0\ref\McpWorkshop.Shared.dll
